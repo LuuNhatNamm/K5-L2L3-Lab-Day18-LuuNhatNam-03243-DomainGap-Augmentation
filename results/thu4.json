@@ -1,0 +1,80 @@
+{
+  "name": "thu4",
+  "seed": 0,
+  "config": {
+    "note": "Giữ dữ liệu thu2, thử Mosaic để xem ghép cảnh có cải thiện AP50 không.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "mosaic": 1.0
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 90,
+  "labels": "d7dccb0fa3d2",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 23,
+        "tp": 12,
+        "fp": 10,
+        "ap50": 45.1,
+        "recall": 52.2,
+        "precision": 54.5
+      },
+      "car": {
+        "support": 103,
+        "tp": 67,
+        "fp": 19,
+        "ap50": 67.3,
+        "recall": 65.0,
+        "precision": 77.9
+      },
+      "all": {
+        "support": 126,
+        "tp": 79,
+        "fp": 29,
+        "ap50": 56.2,
+        "recall": 62.7,
+        "precision": 73.1
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 98.0
+      }
+    }
+  }
+}

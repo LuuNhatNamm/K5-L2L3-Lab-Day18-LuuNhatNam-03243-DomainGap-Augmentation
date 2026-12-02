@@ -1,0 +1,14 @@
+{
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "note": "Giữ dữ liệu thu2, thử lật ngang để xem AP50 trên ảnh thật có tăng không.",
+  "augment": {
+    "fliplr": 0.5
+  }
+}
